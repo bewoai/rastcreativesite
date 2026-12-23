@@ -1276,16 +1276,66 @@ export const LOCATION_CONTENT: Record<string, LocationContent> = {
       "Kocaeli'nde drone çekimi en çok fabrika ve lojistik tesislerinin tanıtımı, inşaat ilerleme takibi ve gayrimenkul projeleri için kullanılıyor. Büyük bir tesisin ölçeğini, yerleşimini ve ulaşım bağlantılarını göstermenin en etkili yolu havadan bir plan.",
       "Tesis ve sanayi bölgelerinde uçuş öncesinde izin ve güvenlik koşullarını firma ile birlikte netleştiriyor, çekimi bu çerçevede planlıyoruz. Ekibimizde, kurucu ortağımız Muhammed Ekrem Adnan'da SHGM İHA-1 ticari pilot lisansı var.",
     ],
+    sections: [
+      {
+        heading: "Kocaeli'nde drone çekimi ne için kullanılıyor?",
+        items: [
+          { title: "Fabrika ve OSB tesisleri", text: "Tanıtım filminin açılışı: arazinin büyüklüğü, binaların yerleşimi, yükleme alanları ve yol bağlantısı. İçerideki üretim çekimiyle aynı gün planlanabiliyor." },
+          { title: "Liman, tersane ve lojistik", text: "Depolama sahası, rıhtım ve sevkiyat düzenini tek karede gösteren planlar; uçuş, konumun izin koşullarına bağlı." },
+          { title: "İnşaat ilerleme takibi", text: "Şantiyeyi aynı noktalardan ve aynı açıdan düzenli çekip aylar arası karşılaştırılabilir video hazırlamak." },
+          { title: "Gayrimenkul, otel ve turizm", text: "Parselin ya da tesisin konumu, yola ve sahile ya da ormana uzaklığı; Kartepe ve kıyı tarafındaki işletmeler için satış ve tanıtım videosu." },
+        ],
+      },
+      {
+        heading: "Teklif için ne göndermeniz yeterli?",
+        items: [
+          { text: "Çekim yerinin konum linki" },
+          { text: "Görüntülerin nerede kullanılacağı: web sitesi, sosyal medya, fuar ya da reklam" },
+          { text: "Yalnız havadan mı, yerden çekimle birlikte mi" },
+          { text: "Tarih aralığınız ve tesisteki güvenlik ya da ziyaretçi kuralları" },
+        ],
+      },
+    ],
+    stepsHeading: "Drone çekimi nasıl ilerler, ne kadar sürer?",
+    steps: [
+      { title: "Konum ve amaç", time: "ön görüşme, 15–30 dakika", text: "Konum linkini, kullanım yerini ve tarih aralığını konuşuyoruz." },
+      { title: "Uçuş uygunluk kontrolü", time: "çekimden önce", text: "Konumun hangi izin bölgesinde kaldığını kontrol ediyor, tesis onayını ve gerekiyorsa izin takvimini netleştiriyoruz. Uçuş mümkün değilse çekim gününden önce söylüyoruz." },
+      { title: "Çekim", time: "havadan planlar genellikle 1–3 saat", text: "Işık ve rüzgâr uygun olduğunda uçuyoruz. Hava uygun değilse yedek gün belirleniyor." },
+      { title: "Kurgu ve teslim", time: "çekimden sonra genellikle 1–2 hafta", text: "Yatay ve dikey formatlarda kurgulu video teslim ediyoruz; ham görüntü istenirse kapsama ekleniyor." },
+    ],
+    projects: [
+      "canex-tanitim-filmi",
+      "mavi-vatan-gemi-insa",
+      "meteors-shipping-tanitim-filmi",
+      "duru-optik-tanitim",
+      "chint-power-milas-urun-tanitimi",
+      "federal-reklam-filmi",
+    ],
+    projectsHeading: "Portföyden endüstriyel ve tanıtım işleri",
+    projectsIntro:
+      "Canex, Mavi Vatan, Meteors Shipping ve Duru Optik işlerinde drone görüntüsü var. Duru Optik 2026 tarihli; endüstriyel filmler 2024 tarihli, kurucu ortaklarımızın stüdyoyu kurmadan önceki çalışmaları.",
     links: [
       { href: "/video-cekimi/kocaeli/", label: "Kocaeli video çekimi: fabrika, liman ve mağaza" },
       { href: "/tanitim-filmi/kocaeli/", label: "Kocaeli fabrika ve kurumsal tanıtım filmi" },
       { href: "/drone-cekimi/sakarya/", label: "Drone çekiminde lisans, izin ve inşaat ilerleme takibi" },
+      { href: "/drone-cekimi/gebze/", label: "Gebze drone çekimi: OSB tesisleri" },
+      { href: "/blog/drone-cekimi-fiyati-neye-gore-belirlenir/", label: "Drone çekimi fiyatı neye göre belirlenir?" },
     ],
     faqs: [
       {
         question: "Fabrika ya da şantiye üzerinde drone uçurmak için izin gerekir mi?",
         answer:
-          "Uçuşun yapılacağı bölgeye ve havalimanı/askeri alan yakınlığına göre izin gereklilikleri değişir. Çekimden önce konumu kontrol edip gerekli koşulları ve tesis yönetiminin onayını birlikte netleştiriyoruz.",
+          "Konuma bağlı. 30 Temmuz 2026'da yürürlüğe giren SHGM İHA Talimatı'na (SHT-İHA) göre yeşil bölgelerde ayrıca operasyon izni aranmıyor; diğer sahalarda uçuş izne tabi. Çekimden önce konumu kontrol edip gerekli koşulları ve tesis yönetiminin onayını birlikte netleştiriyoruz.",
+      },
+      {
+        question: "Kocaeli'de hangi ilçelere drone çekimine geliyorsunuz?",
+        answer:
+          "İzmit, Gebze, Dilovası, Körfez, Gölcük, Kartepe ve Başiskele'ye Serdivan'dan aynı gün gidip dönüyoruz. Uçuşun mümkün olup olmadığı ilçeye değil, konumun izin koşullarına bağlı.",
+      },
+      {
+        question: "Yalnız drone çekimi yaptırabilir miyim?",
+        answer:
+          "Evet. Tesis, arazi ya da proje alanı için yalnız havadan çekim yapıyoruz. Üretim hattı ya da ekip de anlatılacaksa yerden çekimi aynı güne eklemek çoğu zaman daha verimli oluyor.",
       },
     ],
   },
@@ -1297,6 +1347,17 @@ export const LOCATION_CONTENT: Record<string, LocationContent> = {
     paragraphs: [
       "Gebze'deki organize sanayi bölgelerinde drone çekimi; tesisin büyüklüğünü, yükleme alanlarını ve otoyol/liman bağlantılarını göstermek için kullanılıyor. Bu planlar kurumsal tanıtım filmlerinde, web sitesi açılış videolarında ve fuar sunumlarında güçlü bir açılış sağlıyor.",
       "Havadan çekimi yer çekimiyle aynı gün yaparak tek prodüksiyonda tamamlıyoruz.",
+    ],
+    faqs: [
+      {
+        question: "Gebze OSB'de drone çekimi için ne gerekiyor?",
+        answer:
+          "Önce tesis yönetiminin onayı ve konumun uçuş izni durumu. 30 Temmuz 2026 tarihli SHGM İHA Talimatı'na göre yeşil bölge dışındaki sahalarda uçuş izne tabi; konum linkinizi gönderdiğinizde çekimden önce kontrol ediyoruz.",
+      },
+    ],
+    links: [
+      { href: "/drone-cekimi/kocaeli/", label: "Kocaeli drone çekimi: kullanım alanları ve süreç" },
+      { href: "/sosyal-medya-icerigi/gebze/", label: "Gebze sosyal medya ajansı: sanayi ve B2B markaları" },
     ],
   },
 
@@ -1317,6 +1378,7 @@ export const LOCATION_CONTENT: Record<string, LocationContent> = {
         heading: "Lisans, izin ve güvenlik",
         paragraphs: [
           "Ticari drone çekimini SHGM (Sivil Havacılık Genel Müdürlüğü) kurallarına göre yapıyoruz; ekibimizde, kurucu ortağımız Muhammed Ekrem Adnan'da SHGM İHA-1 ticari pilot lisansı var. Her çekimden önce konumu kontrol ediyoruz: havalimanı ya da askeri alan yakınlığı, kamu tesisi ve kalabalık üzeri gibi kısıtlar varsa bunu teklif aşamasında söylüyor, izin gerekiyorsa takvime baştan koyuyoruz. Fabrika, şantiye ve özel arazilerde uçuştan önce tesis yönetiminin onayını alıyoruz.",
+          "SHGM'nin İHA Talimatı (SHT-İHA) 30 Temmuz 2026'da yenilendi. Yetki artık aracın ağırlığına değil pilot lisansı seviyesine (P0, P1, P2) ve uçulacak bölgeye bağlı; ticari çekim için en az P1 gerekiyor, eski İHA-1 belgeleri P1'e dönüştürülüyor ve uyum süresi 31 Temmuz 2027'ye kadar. Yeşil bölgelerde ayrıca operasyon izni aranmıyor, diğer sahalarda uçuş izne tabi.",
         ],
       },
       {
@@ -1357,7 +1419,7 @@ export const LOCATION_CONTENT: Record<string, LocationContent> = {
       {
         question: "Sakarya'da her yerde drone uçurulabilir mi?",
         answer:
-          "Hayır. Havalimanı ve askeri alan çevresi, bazı kamu tesisleri ve kalabalıkların üzeri SHGM kurallarına göre kısıtlıdır ya da ayrı izin ister. Fabrika veya şantiye üzerinde uçmak için tesis yönetiminin onayı da gerekir. Konum linkini gönderdiğinizde uçuşa uygunluğu kontrol ediyoruz; uygun değilse bunu çekim gününden önce söylüyoruz.",
+          "Hayır. 30 Temmuz 2026 tarihli SHGM İHA Talimatı'na göre yeşil bölgeler dışındaki sahalarda uçuş izne tabi; havalimanı ve askeri alan çevresi gibi kapatılan sahalarda ayrıca ilgili kurumun uygunluğu gerekiyor. Fabrika veya şantiye üzerinde uçmak için tesis yönetiminin onayı da gerekir. Konum linkini gönderdiğinizde uçuşa uygunluğu kontrol ediyoruz; uygun değilse bunu çekim gününden önce söylüyoruz.",
       },
       {
         question: "Hava kötü olursa drone çekimi ne olur?",
@@ -1487,16 +1549,48 @@ export const LOCATION_CONTENT: Record<string, LocationContent> = {
       "Kocaeli'de sosyal medya ihtiyacı iki uçta toplanıyor: İzmit ve Gebze hattındaki sanayi ve B2B firmaları için kurumsal güven içerikleri, ilçelerdeki yerel işletmeler için ise müşteriye görünür olmayı sağlayan kısa videolar.",
       "Her iki durumda da yaklaşımımız aynı: aylık içerik planı, planlı çekim günü, kurgu, paylaşım takvimi ve aylık rapor.",
     ],
+    sections: [
+      {
+        heading: "Aylık sosyal medya yönetimine neler dahil?",
+        items: [
+          { title: "Aylık plan", text: "Hedef (teklif talebi, mesaj, mağaza ziyareti, işe alım), ayın video konuları ve paylaşım takvimi onayınıza gelir." },
+          { title: "Çekim günü", text: "İşletmenizde ya da tesisinizde bir ya da iki planlı gün; fabrikada iş güvenliği kuralları ve çekilebilecek alanlar önceden netleşir." },
+          { title: "Kurgu ve metin", text: "Dikey Reels, altyazı, kapak ve açıklama metinleri; B2B firmalarda LinkedIn için ayrı kurgu." },
+          { title: "Paylaşım ve rapor", text: "İçerikler onayınızla takvime göre yayına çıkar; ay sonunda erişim, etkileşim, profil ziyareti ve gelen mesajlar özetlenir." },
+          { title: "İsteğe bağlı", text: "Meta (Instagram, Facebook) reklam yönetimi. Reklam bütçesi hizmet bedeline dahil değildir; hekim ve sağlık kuruluşu hesaplarında reklam yönetimi yapmıyoruz." },
+        ],
+      },
+      {
+        heading: "Teklifleri karşılaştırırken neye bakmalı?",
+        items: [
+          { text: "Ayda kaç video ve kaç çekim günü olduğu yazılı mı?" },
+          { text: "Çekimi ve kurguyu kim yapıyor, çekim fiyata dahil mi?" },
+          { text: "Reklam bütçesi ayrı mı, reklam hesabı kimin adına?" },
+          { text: "Her ay hangi rakamlar raporlanıyor?" },
+        ],
+      },
+    ],
     faqs: [
       {
         question: "Kocaeli'de sosyal medya ajansı olarak hangi ilçelere geliyorsunuz?",
         answer:
           "İzmit, Gebze, Gölcük, Darıca ve Kartepe'ye Sakarya'dan aynı gün geliyoruz. Ayın videolarını bir ya da iki planlı çekim gününde topluca çekip paylaşım takvimine yayıyoruz; kaç çekim günü ve kaç video olacağı teklifte yazılı olur.",
       },
+      {
+        question: "Kocaeli'de sosyal medya yönetimi fiyatı neye göre belirlenir?",
+        answer:
+          "Aylık video sayısı, çekim günü sayısı, yönetilecek platformlar ve reklam yönetiminin kapsama girip girmediği belirliyor. Sabit fiyat listesi yayınlamıyoruz; ücretsiz ön görüşmeden sonra yazılı teklif veriyoruz.",
+      },
+      {
+        question: "Hesabı kendimiz yönetsek, yalnız video üretimi alabilir miyiz?",
+        answer:
+          "Evet. Ayın videolarını planlayıp çekiyor ve kurguluyoruz; paylaşımı ve mesajları kendi ekibiniz yürütüyor. Dilerseniz yalnız danışmanlık da verebiliyoruz.",
+      },
     ],
     links: [
       { href: "/sosyal-medya-icerigi/izmit/", label: "İzmit sosyal medya yönetimi ve danışmanlığı" },
       { href: "/sosyal-medya-icerigi/gebze/", label: "Gebze sosyal medya ajansı: sanayi ve B2B markaları" },
+      { href: "/blog/sosyal-medya-yonetimi-fiyati-neye-gore-belirlenir/", label: "Sosyal medya yönetimi fiyatı neye göre belirlenir?" },
       { href: "/projeler/vaka/aytas-home/", label: "Aytaş Home vaka çalışması: 4 ayda etkileşim +%311" },
     ],
   },

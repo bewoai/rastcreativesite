@@ -3,7 +3,7 @@ title: "Reklam senaryosu nedir, nasıl yazılır?"
 seoTitle: "Reklam Senaryosu Nedir, Nasıl Yazılır? Örnekli Rehber"
 description: "Reklam senaryosu nedir, nasıl yazılır? Kanca, mesaj, kanıt ve çağrı; iki sütunlu senaryo formatı ve 15 saniyelik örnek bir reklam senaryosu."
 pubDate: 2026-10-07
-updatedDate: 2026-11-10
+updatedDate: 2026-12-23
 faq:
   - question: "Reklam senaryosu nedir?"
     answer: "Reklam senaryosu, bir reklam filminde ekranda ne görüneceğini, ne duyulacağını ve izleyicinin hangi sırayla neyi anlayacağını önceden yazıya döken plandır. Kısa reklamlarda görüntü ve ses/yazı olmak üzere iki sütunlu bir tablo yeterlidir."
@@ -73,4 +73,4 @@ Aynı metinden 6 saniyelik bir versiyon çıkarmak için yalnızca kanca ve ça�
 
 ## Senaryoyu birlikte yazalım
 
-Rast Creative'de [reklam filmi](/reklam-filmi/sakarya/) projelerine senaryo ile başlıyoruz: ön görüşmede markanızı, hedef kitlenizi ve yayın planınızı dinliyor, ardından görüntü–ses tablosuyla senaryoyu birlikte netleştiriyoruz. Çekim ve kurgu bu metne göre ilerliyor. Reklam filminizi planlıyorsanız [ücretsiz ön görüşme](/iletisim/) için bize yazın.
+Rast Creative'de [reklam filmi](/reklam-filmi/sakarya/) projelerine senaryo ile başlıyoruz: ön görüşmede markanızı, hedef kitlenizi ve yayın planınızı dinliyor, ardından görüntü–ses tablosuyla senaryoyu birlikte netleştiriyoruz. Çekim ve kurgu bu metne göre ilerliyor. Reklam filminizi planlıyorsanız [ücretsiz ön görüşme](/iletisim/) için bize yazın. Kocaeli’deki işletmeler için [Kocaeli reklam filmi](/reklam-filmi/kocaeli/) sayfasına, çekim gününün nasıl geçtiği için [Sakarya video çekimi](/video-cekimi/sakarya/) sayfasına bakabilirsiniz.

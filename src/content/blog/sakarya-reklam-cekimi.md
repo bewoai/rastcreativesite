@@ -105,7 +105,7 @@ Reklam çekimi süreci, projenin kapsamına ve teknik detaylarına bağlı olara
 
 ### Drone çekimi için yasal izinler gerekiyor mu?
 
-Evet, ticari amaçlı drone ve hava çekimi işlemleri için Sivil Havacılık Genel Müdürlüğü (SHGM) kaydı ve ilgili bölgelerden uçuş izni alınması zorunludur. Özellikle Organize Sanayi Bölgeleri (OSB) ve kalabalık yerleşim yerlerinde yapılacak çekimlerde güvenlik protokollerine ve yerel yönetmeliklere harfiyen uyulması gerekir. Profesyonel ekibimiz, tüm yasal süreçleri ve izinleri sizin adınıza koordine ederek güvenli bir çekim süreci yürütür.
+Ticari drone çekiminde pilot lisansı ve SHGM kaydı gerekir; uçuş izni ise konuma bağlıdır. 30 Temmuz 2026’da yürürlüğe giren [SHGM İHA Talimatı (SHT-İHA)](https://web.shgm.gov.tr/tr/genel-duyurular/7645-insansiz-hava-araci-sistemleri-talimati-sht-iha-yayimlanmistir) yeşil bölgelerde ayrıca operasyon izni aramıyor; diğer sahalarda uçuş izne tabi. Özellikle Organize Sanayi Bölgeleri (OSB) ve kalabalık yerleşim yerlerinde yapılacak çekimlerde güvenlik protokollerine ve yerel yönetmeliklere harfiyen uyulması gerekir. Profesyonel ekibimiz, tüm yasal süreçleri ve izinleri sizin adınıza koordine ederek güvenli bir çekim süreci yürütür.
 
 ### Çekilen videolar hangi platformlarda kullanılabilir?
 

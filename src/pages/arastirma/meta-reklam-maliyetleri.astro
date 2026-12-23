@@ -39,9 +39,9 @@ const PAGE_URL = new URL(PATH, SITE.url).href;
 const CSV = `${PATH}rast-meta-reklam-maliyetleri.csv`;
 const PUBLISHED = "2026-11-05";
 const h1 = "Türkiye’de Meta (Instagram/Facebook) Reklam Maliyetleri 2026: Yerel İşletmeler İçin Gerçek Veriler";
-const title = "Türkiye Meta Reklam Maliyetleri 2026: CPM, CPC, Mesaj";
+const title = "Meta Reklam Maliyeti ve Fiyatları 2026: CPM Kaç TL?";
 const description =
-  "Türkiye’de Instagram ve Facebook reklam maliyetleri 2026: CPM, CPC, mesaj ve ThruPlay başı maliyet, vergi ve kur. Kaynaklı veriler ve kendi kampanya aralıklarımız.";
+  "Instagram reklamı kaç TL? Ekim 2026'da 19 kampanyamızda medyan CPM 67,11 TL, mesaj başı 76–211 TL. Türkiye kıyasları, KDV ve %5 konum ücreti, kaynaklarıyla.";
 
 // Sibling research page (built by another agent): link only if it exists.
 const sibling = Object.keys(
@@ -110,6 +110,11 @@ const groups: { id: string; eyebrow: string; heading: string; intro: string; sta
 ];
 
 const faqs = [
+  {
+    question: "Meta reklam fiyatları ne kadar, sabit bir ücreti var mı?",
+    answer:
+      "Sabit bir fiyat listesi yok; her gösterim açık artırmayla fiyatlanır ve bütçeyi siz belirlersiniz. Ekim 2026’da yönettiğimiz 19 kampanyada medyan CPM (1.000 gösterim) 67,11 TL, profil ziyareti başı 0,49–3,66 TL, mesaj konuşması başı 76–211 TL oldu. Bunlar Meta’ya ödenen reklam harcamasıdır: KDV, konum ücreti ve ajans hizmet bedeli dahil değildir.",
+  },
   {
     question: "Türkiye’de Instagram reklamında 1.000 gösterim ne kadar?",
     answer: `Ekim 2026’da Türkiye’ye gösterilen Meta reklamlarında medyan CPM 2,64 $ oldu (AdKit; TCMB ${USD_TRY_DATE} kuruyla yaklaşık 132 TL). Bizim yönettiğimiz hesaplarda aynı ay 19 kampanyanın medyan CPM’i 67,11 TL’ydi; video izlenme hedefli kampanyalarda 13–41 TL, mesaj hedefli kampanyalarda 149–171 TL aralığına çıktı. Yani CPM’i en çok kampanya hedefi belirliyor.`,
@@ -442,8 +447,10 @@ const jsonLd = [
       <h2>Kendi hesabınızın rakamlarını bu tabloyla karşılaştırmak ister misiniz?</h2>
       <p>
         Rast Creative, Sakarya’dan yerel işletmelere reklam videosu çekiyor ve Meta reklamlarını yönetiyor. Reklam hesabınıza
-        birlikte bakalım; hangi hedefin size uygun olduğunu konuşalım. <a href="/sosyal-medya-icerigi/">Sosyal medya içeriği</a>
-        ve <a href="/reklam-filmi/">reklam filmi</a> sayfalarına da göz atabilirsiniz.
+        birlikte bakalım; hangi hedefin size uygun olduğunu konuşalım. İlgili sayfalar:
+        <a href="/sosyal-medya-icerigi/sakarya/">Sakarya sosyal medya yönetimi</a>,
+        <a href="/sosyal-medya-icerigi/kocaeli/">Kocaeli sosyal medya ajansı</a> ve
+        <a href="/reklam-filmi/sakarya/">Sakarya reklam filmi</a>.
       </p>
       <Button href={PRIMARY_CTA.href}>Görüşelim</Button>
     </div>

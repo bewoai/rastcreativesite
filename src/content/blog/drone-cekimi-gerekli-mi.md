@@ -3,6 +3,7 @@ title: "Drone çekimi gerçekten gerekli mi? Dürüst bir cevap"
 seoTitle: "Drone Çekimi Gerçekten Gerekli mi?"
 description: "Drone etkileyici ama her projede şart değil. Havadan çekimin gerçekten değer kattığı yerleri Sakarya'daki deneyimimizle dürüstçe anlattık."
 pubDate: 2026-06-13
+updatedDate: 2026-12-23
 cover: ../../assets/photos/aerial-drone-landscape.jpg
 coverAlt: "Havadan drone ile çekilmiş kıvrımlı yol ve tarım arazileri"
 tags: ["drone", "havadan çekim", "Sakarya", "tanıtım filmi"]
@@ -22,6 +23,10 @@ Küçük bir iç mekânı, bir ürün çekimini ya da bir röportajı anlatırke
 ## Birkaç pratik not
 
 Drone romantik değil, teknik bir iş. Bazı bölgelerde uçuş **izni** gerekir; kalabalık alanlar, havaalanı yakını ve bazı kamu alanları kısıtlıdır. Bir de hava: rüzgâr ve yağmur planı bozar. Biz bunları baştan kontrol edip çekim gününü ona göre planlıyoruz ki sette sürprizle karşılaşmayalım.
+
+Kurallar 2026’da değişti: 30 Temmuz’da yürürlüğe giren [SHGM İHA Talimatı (SHT-İHA)](https://web.shgm.gov.tr/tr/genel-duyurular/7645-insansiz-hava-araci-sistemleri-talimati-sht-iha-yayimlanmistir) ile yetki, pilot lisansı seviyesine ve uçulacak bölgeye bağlandı. Ticari çekim için en az P1 lisansı gerekiyor. Yeşil bölgelerde ayrıca operasyon izni aranmıyor, diğer sahalarda uçuş izne tabi.
+
+Bölgenize göre süreci ve örnek işleri [Sakarya drone çekimi](/drone-cekimi/sakarya/), [Kocaeli drone çekimi](/drone-cekimi/kocaeli/) ve [Gebze drone çekimi](/drone-cekimi/gebze/) sayfalarında anlattık.
 
 ## Özet
 

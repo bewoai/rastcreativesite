@@ -106,3 +106,7 @@ Kâğıt zemin ve bölgesel keşif akışı korunur. Bu URL standardizasyonu gö
 - Liste tek yerde: `src/data/consolidated.ts` (36 URL: 11 ürün-mekan ilçesi + 0 tık, <10 gösterim/90 gün, özel içeriği olmayan video/sosyal/tanıtım/reklam ilçe sayfaları). Drone ilçe sayfaları ve tık/≥10 gösterim alan sayfalar kaldı.
 - Bu rotalar üretilmez (getStaticPaths), sitemap'te yok; `public/.htaccess` her biri için 301 → `/<hizmet>/sakarya/`. Liste değişirse ikisini birlikte güncelle.
 - Tüm iç linkler `isConsolidated()` / `serviceLocationHref()` üzerinden; Sakarya sayfalarında `#ilceler` bölümü 11 ilçeyi metin olarak tutar (konsolide ilçeler kendi metniyle, kalanlar linkle).
+
+## 23.12.2026 SEO turu
+- Kocaeli drone ve Kocaeli sosyal medya sayfaları derinleştirildi; Sakarya/Gebze drone ve iki blog yazısı 30.07.2026 tarihli SHT-İHA’ya göre güncellendi (P0/P1/P2, yeşil bölge). İHATTYS duyurulunca ve 31.07.2027 uyum süresi dolunca bu metinler yeniden kontrol edilecek.
+- Title/description değişen tek sayfa: /arastirma/meta-reklam-maliyetleri/. Etkisi ~20.01.2027’de ölçülecek.
