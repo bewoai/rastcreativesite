@@ -50,3 +50,10 @@ basılıyor (`mode: "word"`); logo gelince `src` ile değiştirilir.
 - `/ekip/` → `/hakkimizda/` ve `/projeler/(vaka|marka|kategori)/` → `/projeler/` 301'leri
   eklendi. Bu adresler eskiden sunucunun ham 403 sayfasını döndürüyordu.
   `ErrorDocument 403` markalı 404 sayfasını gösteriyor.
+
+## Güncelleme (26 Aralık): reel serileri
+
+- `/projeler/seri/<slug>/` hesap başına yayınlanmış reeller: veri `src/data/reel-series.json`,
+  seri tanımları `src/data/reel-series.ts`, kapaklar `public/img/isler/`.
+- Yalnız herkese açık yayınlanmış işler; kapağında fiyat ya da çocuk olanlar, deneme reelleri
+  ve story'ler alınmaz. Videolar Instagram'da açılır; YouTube'dakiler sayfada oynar.

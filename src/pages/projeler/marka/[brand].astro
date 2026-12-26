@@ -9,6 +9,7 @@ import { breadcrumb } from "../../../lib/schema";
 import { groupByBrand } from "../../../lib/brands";
 import InstagramCard from "../../../components/evren/InstagramCard.astro";
 import { MANAGED_ACCOUNTS } from "../../../data/managed-accounts";
+import { REEL_SERIES } from "../../../data/reel-series";
 
 export async function getStaticPaths() {
   const projects = (await getCollection("projects")).filter(
@@ -22,6 +23,7 @@ export async function getStaticPaths() {
 
 const { brand } = Astro.props;
 const account = MANAGED_ACCOUNTS.find((a) => a.client === brand.name);
+const series = REEL_SERIES.find((s) => s.client === brand.name);
 
 const crumbs = breadcrumb([
   { name: "Ana Sayfa", path: "/" },
@@ -47,6 +49,12 @@ const crumbs = breadcrumb([
       <div class="brand-ig">
         <InstagramCard account={account} projects={brand.projects} />
       </div>
+    )}
+
+    {series && (
+      <p class="series">
+        <a href={`/projeler/seri/${series.slug}/`}>Yayınlanan tüm reeller ({series.items.length}) →</a>
+      </p>
     )}
 
     <div class="grid-cards">
@@ -75,6 +83,11 @@ const crumbs = breadcrumb([
   .brand-ig {
     margin: 1.4rem 0 2rem;
     max-width: 44rem;
+  }
+  .series a {
+    color: var(--amber-text);
+    text-decoration: underline;
+    text-underline-offset: 2px;
   }
   .back {
     display: inline-flex;

@@ -10,6 +10,7 @@ import { groupByBrand, brandHref } from "../../lib/brands";
 import { PROJECT_CATEGORIES } from "../../consts";
 import InstagramCard from "../../components/evren/InstagramCard.astro";
 import { MANAGED_ACCOUNTS } from "../../data/managed-accounts";
+import { REEL_SERIES } from "../../data/reel-series";
 
 const projects = (await getCollection("projects"))
   .filter((p) => !p.data.draft && !p.data.hidden)
@@ -63,6 +64,7 @@ const crumbs = breadcrumb([
   <Section space="tight">
     {/* Quick jump to a category section */}
     <nav class="catnav" aria-label="Kategoriler">
+      <a href="#seriler" class="catnav__chip">Rast'ın kendi işleri</a>
       {
         sections.map((s) => (
           <a href={`#${s.slug}`} class="catnav__chip">
@@ -92,6 +94,22 @@ const crumbs = breadcrumb([
         </section>
       ))
     }
+
+    <section id="seriler" class="catsec">
+      <h2 class="catsec__title">Rast'ın kendi işleri ve reel arşivi</h2>
+      <div class="folder-grid">
+        {REEL_SERIES.map((r) => (
+          <BrandFolder
+            href={`/projeler/seri/${r.slug}/`}
+            name={r.name}
+            category="Reel arşivi"
+            cover={r.cover}
+            count={r.items.length + r.films.length}
+            vertical
+          />
+        ))}
+      </div>
+    </section>
 
     <ProjectsNote />
   </Section>

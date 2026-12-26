@@ -1,0 +1,167 @@
+---
+// Published short videos, gathered per account on one page (no thin page per reel).
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import Section from "../../../components/Section.astro";
+import SectionHeading from "../../../components/SectionHeading.astro";
+import VideoFacade from "../../../components/VideoFacade.astro";
+import ProjectsNote from "../../../components/ProjectsNote.astro";
+import { breadcrumb } from "../../../lib/schema";
+import { REEL_SERIES } from "../../../data/reel-series";
+
+export function getStaticPaths() {
+  return REEL_SERIES.map((s) => ({ params: { seri: s.slug }, props: { series: s } }));
+}
+
+const { series } = Astro.props;
+const month = new Intl.DateTimeFormat("tr-TR", { month: "long", year: "numeric", timeZone: "UTC" });
+const groups = new Map<string, typeof series.items>();
+for (const item of series.items) {
+  const key = month.format(new Date(item.date));
+  groups.set(key, [...(groups.get(key) ?? []), item]);
+}
+const crumbs = breadcrumb([
+  { name: "Ana Sayfa", path: "/" },
+  { name: "Projeler", path: "/projeler/" },
+  { name: series.name, path: `/projeler/seri/${series.slug}/` },
+]);
+---
+
+<BaseLayout title={series.name} description={series.description} jsonLd={crumbs}>
+  <Section>
+    <a href="/projeler/" class="back">← Tüm projeler</a>
+    <SectionHeading eyebrow={series.eyebrow} as="h1">
+      {series.name}
+      <Fragment slot="intro"><p>{series.intro}</p></Fragment>
+    </SectionHeading>
+
+    <h2 class="sh2">Sitede izle</h2>
+    <ul class="films">
+      {series.films.map((f) => (
+        <li>
+          <VideoFacade provider="youtube" videoId={f.youtubeId} title={f.title} poster={f.poster}
+            posterAlt={`${series.name}: ${f.title} videosunun kapağı`} vertical />
+          <p class="films__title">{f.title}</p>
+        </li>
+      ))}
+    </ul>
+    {series.pages.length > 0 && (
+      <p class="more">
+        {series.pages.map((p) => <a href={p.href}>{p.label} →</a>)}
+      </p>
+    )}
+
+    {[...groups].map(([label, items]) => (
+      <>
+        <h2 class="sh2">{label}</h2>
+        <ul class="reels">
+          {items.map((r) => (
+            <li>
+              <a href={r.url} target="_blank" rel="noopener noreferrer" class="reel">
+                <span class="reel__media">
+                  {r.cover ? (
+                    <img src={r.cover} alt={`${series.name}: ${r.title} videosunun kapağı`} width="360" height="640" loading="lazy" decoding="async" />
+                  ) : (
+                    <span class="reel__text" aria-hidden="true">{r.title}</span>
+                  )}
+                </span>
+                <span class="reel__title">{r.title}</span>
+                <span class="reel__meta">Instagram'da izle</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </>
+    ))}
+
+    <ProjectsNote />
+  </Section>
+</BaseLayout>
+
+<style>
+  .back {
+    display: inline-flex;
+    margin-bottom: 1.2rem;
+    font-family: var(--font-utility);
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+  }
+  .sh2 {
+    margin: 2.5rem 0 1.2rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid var(--line);
+    font-size: clamp(1.3rem, 3vw, 1.7rem);
+  }
+  .sh2::first-letter {
+    text-transform: uppercase;
+  }
+  .films,
+  .reels {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+  @media (min-width: 640px) {
+    .films { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .reels { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  }
+  @media (min-width: 1000px) {
+    .reels { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  }
+  .films__title,
+  .reel__title {
+    display: block;
+    margin: 0.5rem 0 0;
+    font-weight: 600;
+    font-size: 0.95rem;
+    line-height: 1.3;
+    color: var(--ink);
+  }
+  .reel {
+    display: block;
+  }
+  .reel__media {
+    display: block;
+    aspect-ratio: 9 / 16;
+    overflow: hidden;
+    border-radius: var(--radius-card);
+    border: 1px solid var(--line);
+    background: var(--ink-band);
+  }
+  .reel__media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .reel__text {
+    display: flex;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    text-align: center;
+    font-family: var(--font-display);
+    color: var(--paper);
+  }
+  .reel__meta {
+    display: block;
+    font-family: var(--font-utility);
+    font-size: 0.78rem;
+    color: var(--amber-text);
+  }
+  .more {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    margin: 1.2rem 0 0;
+  }
+  .more a {
+    color: var(--amber-text);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+</style>
